@@ -1,0 +1,26 @@
+__pycache__/
+*.pyc
+*.pyo
+
+# Carpetas de descarga del script (no subir material de la cátedra)
+curso_*/
+*/00_*/
+*/01_*/
+*/02_*/
+*/03_*/
+*/04_*/
+*/05_*/
+*/06_*/
+*/07_*/
+*/08_*/
+*/09_*/
+
+# Foto de perfil del autor (opcional — si querés que se vea en GitHub, borrá esta línea)
+autor.jpg
+autor.png
+autor.webp
+
+# Editor
+.vscode/
+.idea/
+*.swp
